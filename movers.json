@@ -28888,5 +28888,112 @@
       }
     ],
     "scraped_at": "2026-11-30T20:27:13.031062-05:00"
+  },
+  "2026-12-01": {
+    "gainers": [
+      {
+        "change": "+14.40",
+        "change_pts": null,
+        "close": null,
+        "name": "GitLab Inc.",
+        "open": null,
+        "pct_change": "+31.16%",
+        "price": "",
+        "symbol": "GTLB"
+      },
+      {
+        "change": "+1.76",
+        "change_pts": null,
+        "close": null,
+        "name": "Fervo Energy Company",
+        "open": null,
+        "pct_change": "+17.31%",
+        "price": "",
+        "symbol": "FRVO"
+      },
+      {
+        "change": "+30.63",
+        "change_pts": null,
+        "close": null,
+        "name": "Bloom Energy Corporation",
+        "open": null,
+        "pct_change": "+15.92%",
+        "price": "",
+        "symbol": "BE"
+      },
+      {
+        "change": "+15.64",
+        "change_pts": null,
+        "close": null,
+        "name": "Cerebras Systems Inc.",
+        "open": null,
+        "pct_change": "+15.71%",
+        "price": "",
+        "symbol": "CBRS"
+      },
+      {
+        "change": "+2.11",
+        "change_pts": null,
+        "close": null,
+        "name": "SELLAS Life Sciences Group, Inc.",
+        "open": null,
+        "pct_change": "+14.49%",
+        "price": "",
+        "symbol": "SLS"
+      }
+    ],
+    "losers": [
+      {
+        "change": "-15.53",
+        "change_pts": null,
+        "close": null,
+        "name": "Vaxcyte, Inc.",
+        "open": null,
+        "pct_change": "-23.88%",
+        "price": "",
+        "symbol": "PCVX"
+      },
+      {
+        "change": "-17.54",
+        "change_pts": null,
+        "close": null,
+        "name": "Rubrik, Inc.",
+        "open": null,
+        "pct_change": "-15.03%",
+        "price": "",
+        "symbol": "RBRK"
+      },
+      {
+        "change": "-15.40",
+        "change_pts": null,
+        "close": null,
+        "name": "Credo Technology Group Holding Ltd",
+        "open": null,
+        "pct_change": "-12.79%",
+        "price": "",
+        "symbol": "CRDO"
+      },
+      {
+        "change": "-26.20",
+        "change_pts": null,
+        "close": null,
+        "name": "Okta, Inc.",
+        "open": null,
+        "pct_change": "-12.12%",
+        "price": "",
+        "symbol": "OKTA"
+      },
+      {
+        "change": "-0.89",
+        "change_pts": null,
+        "close": null,
+        "name": "Grifols, S.A.",
+        "open": null,
+        "pct_change": "-10.43%",
+        "price": "",
+        "symbol": "GRFS"
+      }
+    ],
+    "scraped_at": "2026-12-01T20:26:07.248926-05:00"
   }
 }
