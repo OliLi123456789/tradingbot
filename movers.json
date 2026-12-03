@@ -28995,5 +28995,112 @@
       }
     ],
     "scraped_at": "2026-12-01T20:26:07.248926-05:00"
+  },
+  "2026-12-02": {
+    "gainers": [
+      {
+        "change": "+1.91",
+        "change_pts": null,
+        "close": null,
+        "name": "Maase Inc.",
+        "open": null,
+        "pct_change": "+18.87%",
+        "price": "",
+        "symbol": "MAAS"
+      },
+      {
+        "change": "+1.07",
+        "change_pts": null,
+        "close": null,
+        "name": "Newell Brands Inc.",
+        "open": null,
+        "pct_change": "+18.26%",
+        "price": "",
+        "symbol": "NWL"
+      },
+      {
+        "change": "+4.20",
+        "change_pts": null,
+        "close": null,
+        "name": "Summit Therapeutics Inc.",
+        "open": null,
+        "pct_change": "+17.89%",
+        "price": "",
+        "symbol": "SMMT"
+      },
+      {
+        "change": "+154.22",
+        "change_pts": null,
+        "close": null,
+        "name": "argenx SE",
+        "open": null,
+        "pct_change": "+15.63%",
+        "price": "",
+        "symbol": "ARGX"
+      },
+      {
+        "change": "+4.14",
+        "change_pts": null,
+        "close": null,
+        "name": "Netskope, Inc.",
+        "open": null,
+        "pct_change": "+14.95%",
+        "price": "",
+        "symbol": "NTSK"
+      }
+    ],
+    "losers": [
+      {
+        "change": "-64.71",
+        "change_pts": null,
+        "close": null,
+        "name": "MongoDB, Inc.",
+        "open": null,
+        "pct_change": "-19.26%",
+        "price": "",
+        "symbol": "MDB"
+      },
+      {
+        "change": "-3.90",
+        "change_pts": null,
+        "close": null,
+        "name": "Macy's, Inc.",
+        "open": null,
+        "pct_change": "-15.74%",
+        "price": "",
+        "symbol": "M"
+      },
+      {
+        "change": "-3.07",
+        "change_pts": null,
+        "close": null,
+        "name": "American Eagle Outfitters, Inc.",
+        "open": null,
+        "pct_change": "-13.92%",
+        "price": "",
+        "symbol": "AEO"
+      },
+      {
+        "change": "-21.68",
+        "change_pts": null,
+        "close": null,
+        "name": "Salesforce, Inc.",
+        "open": null,
+        "pct_change": "-11.15%",
+        "price": "",
+        "symbol": "CRM"
+      },
+      {
+        "change": "-9.83",
+        "change_pts": null,
+        "close": null,
+        "name": "Dianthus Therapeutics, Inc.",
+        "open": null,
+        "pct_change": "-10.00%",
+        "price": "",
+        "symbol": "DNTH"
+      }
+    ],
+    "scraped_at": "2026-12-02T20:28:02.306958-05:00"
   }
 }
