@@ -1877,6 +1877,12 @@
       "date": "2026-12-02",
       "open": 41.31,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 43.01,
+      "pct_long": NaN
     }
   ],
   "AAON|2026-05-07": [
@@ -4251,6 +4257,12 @@
       "date": "2026-12-02",
       "open": 85.37,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 83.37,
+      "pct_long": NaN
     }
   ],
   "ACN|2026-06-18": [
@@ -4554,6 +4566,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 364.08,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 352.44,
       "pct_long": NaN
     }
   ],
@@ -6325,6 +6343,14 @@
       "pct_long": NaN
     }
   ],
+  "AEO|2026-12-02": [
+    {
+      "close": 20.45,
+      "date": "2026-12-03",
+      "open": 19.49,
+      "pct_long": 4.93
+    }
+  ],
   "AERO|2026-03-12": [
     {
       "close": 13.43,
@@ -8016,6 +8042,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 205.18,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 210.02,
       "pct_long": NaN
     }
   ],
@@ -10837,6 +10869,12 @@
       "date": "2026-12-02",
       "open": 24.22,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 24.25,
+      "pct_long": NaN
     }
   ],
   "AMZN|2026-07-31": [
@@ -11345,6 +11383,12 @@
       "date": "2026-12-02",
       "open": 190.89,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 184.0,
+      "pct_long": NaN
     }
   ],
   "ANT|2026-11-19": [
@@ -11395,6 +11439,12 @@
       "date": "2026-12-02",
       "open": 106.9,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 116.88,
+      "pct_long": NaN
     }
   ],
   "ANT|2026-11-30": [
@@ -11408,6 +11458,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 106.9,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 116.88,
       "pct_long": NaN
     }
   ],
@@ -12472,6 +12528,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 14.82,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 15.47,
       "pct_long": NaN
     }
   ],
@@ -13555,6 +13617,12 @@
       "date": "2026-12-02",
       "open": 15.63,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 15.62,
+      "pct_long": NaN
     }
   ],
   "ARDT|2026-11-18": [
@@ -13610,6 +13678,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 15.63,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 15.62,
       "pct_long": NaN
     }
   ],
@@ -13815,6 +13889,14 @@
       "date": "2026-10-23",
       "open": 875.98,
       "pct_long": -0.26
+    }
+  ],
+  "ARGX|2026-12-02": [
+    {
+      "close": 1195.23,
+      "date": "2026-12-03",
+      "open": 1172.47,
+      "pct_long": 1.94
     }
   ],
   "ARM|2026-03-25": [
@@ -16017,6 +16099,12 @@
       "date": "2026-12-02",
       "open": 28.58,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 30.14,
+      "pct_long": NaN
     }
   ],
   "ATAI|2026-07-14": [
@@ -17130,6 +17218,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 18.27,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 18.24,
       "pct_long": NaN
     }
   ],
@@ -19685,6 +19779,12 @@
       "date": "2026-12-02",
       "open": 37.8,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 38.96,
+      "pct_long": NaN
     }
   ],
   "AXTI|2026-11-24": [
@@ -19716,6 +19816,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 37.8,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 38.96,
       "pct_long": NaN
     }
   ],
@@ -20322,6 +20428,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 357.94,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 355.08,
       "pct_long": NaN
     }
   ],
@@ -20948,6 +21060,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 18.2,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 17.71,
       "pct_long": NaN
     }
   ],
@@ -22459,6 +22577,12 @@
       "date": "2026-12-02",
       "open": 219.2,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 231.74,
+      "pct_long": NaN
     }
   ],
   "BE|2026-12-01": [
@@ -22467,6 +22591,12 @@
       "date": "2026-12-02",
       "open": 219.2,
       "pct_long": 3.01
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 231.74,
+      "pct_long": NaN
     }
   ],
   "BF-B|2026-03-04": [
@@ -24161,6 +24291,12 @@
       "date": "2026-12-02",
       "open": 62.1,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 61.94,
+      "pct_long": NaN
     }
   ],
   "BIO|2026-05-18": [
@@ -24272,6 +24408,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 45.28,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 45.87,
       "pct_long": NaN
     }
   ],
@@ -25968,6 +26110,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 145.94,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 146.0,
       "pct_long": NaN
     }
   ],
@@ -30279,6 +30427,12 @@
       "date": "2026-12-02",
       "open": 14.04,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 14.06,
+      "pct_long": NaN
     }
   ],
   "CAAP|2026-09-28": [
@@ -32803,6 +32957,12 @@
       "date": "2026-12-02",
       "open": 113.42,
       "pct_long": 7.82
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 122.07,
+      "pct_long": NaN
     }
   ],
   "CBZ|2026-07-29": [
@@ -33520,6 +33680,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 5.69,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 5.8,
       "pct_long": NaN
     }
   ],
@@ -34505,6 +34671,12 @@
       "date": "2026-12-02",
       "open": 74.86,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 75.23,
+      "pct_long": NaN
     }
   ],
   "CELH|2025-11-06": [
@@ -34599,6 +34771,12 @@
       "date": "2026-12-02",
       "open": 30.98,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 30.71,
+      "pct_long": NaN
     }
   ],
   "CENT|2026-11-23": [
@@ -34637,6 +34815,12 @@
       "date": "2026-12-02",
       "open": 35.95,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 35.42,
+      "pct_long": NaN
     }
   ],
   "CENT|2026-11-25": [
@@ -34662,6 +34846,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 35.95,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 35.42,
       "pct_long": NaN
     }
   ],
@@ -41607,6 +41797,12 @@
       "date": "2026-12-02",
       "open": 109.15,
       "pct_long": 3.54
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 113.8,
+      "pct_long": NaN
     }
   ],
   "CRGY|2025-12-16": [
@@ -42349,6 +42545,20 @@
       "date": "2026-12-02",
       "open": 193.96,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 172.44,
+      "pct_long": NaN
+    }
+  ],
+  "CRM|2026-12-02": [
+    {
+      "close": 182.88,
+      "date": "2026-12-03",
+      "open": 172.44,
+      "pct_long": 6.05
     }
   ],
   "CRNX|2026-01-07": [
@@ -42794,6 +43004,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 228.02,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 260.75,
       "pct_long": NaN
     }
   ],
@@ -44278,6 +44494,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 31.72,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 31.5,
       "pct_long": NaN
     }
   ],
@@ -48101,6 +48323,12 @@
       "date": "2026-12-02",
       "open": 150.25,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 144.85,
+      "pct_long": NaN
     }
   ],
   "DK|2026-04-17": [
@@ -48781,6 +49009,14 @@
       "date": "2026-08-03",
       "open": 105.64,
       "pct_long": 0.36
+    }
+  ],
+  "DNTH|2026-12-02": [
+    {
+      "close": 87.42,
+      "date": "2026-12-03",
+      "open": 88.91,
+      "pct_long": -1.68
     }
   ],
   "DOCN|2026-01-26": [
@@ -51124,6 +51360,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 187.27,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 196.5,
       "pct_long": NaN
     }
   ],
@@ -55872,6 +56114,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 22.29,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 22.08,
       "pct_long": NaN
     }
   ],
@@ -65265,6 +65513,12 @@
       "date": "2026-12-02",
       "open": 11.79,
       "pct_long": 4.58
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 12.32,
+      "pct_long": NaN
     }
   ],
   "FSK|2026-02-26": [
@@ -67212,6 +67466,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 23.2,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 21.94,
       "pct_long": NaN
     }
   ],
@@ -70589,6 +70849,12 @@
       "date": "2026-12-02",
       "open": 95.75,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 92.94,
+      "pct_long": NaN
     }
   ],
   "GPOR|2026-03-09": [
@@ -71073,6 +71339,12 @@
       "date": "2026-12-02",
       "open": 7.38,
       "pct_long": -7.18
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 6.93,
+      "pct_long": NaN
     }
   ],
   "GRND|2025-11-24": [
@@ -71625,6 +71897,12 @@
       "date": "2026-12-02",
       "open": 58.35,
       "pct_long": -7.95
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 53.51,
+      "pct_long": NaN
     }
   ],
   "GTX|2026-04-30": [
@@ -71780,6 +72058,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 7.13,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 7.33,
       "pct_long": NaN
     }
   ],
@@ -74323,6 +74607,12 @@
       "date": "2026-12-02",
       "open": 30.62,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 31.71,
+      "pct_long": NaN
     }
   ],
   "HQY|2026-08-27": [
@@ -75875,6 +76165,12 @@
       "date": "2026-12-02",
       "open": 417.63,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 435.27,
+      "pct_long": NaN
     }
   ],
   "HUN|2026-06-16": [
@@ -76598,6 +76894,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 64.46,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 67.14,
       "pct_long": NaN
     }
   ],
@@ -79109,6 +79411,12 @@
       "date": "2026-12-02",
       "open": 28.87,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 29.66,
+      "pct_long": NaN
     }
   ],
   "IESC|2025-12-17": [
@@ -81130,6 +81438,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 170.8,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 170.75,
       "pct_long": NaN
     }
   ],
@@ -84031,6 +84345,12 @@
       "date": "2026-12-02",
       "open": 15.18,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 16.02,
+      "pct_long": NaN
     }
   ],
   "IREN|2026-11-23": [
@@ -84068,6 +84388,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 15.18,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 16.02,
       "pct_long": NaN
     }
   ],
@@ -87841,6 +88167,12 @@
       "date": "2026-12-02",
       "open": 26.99,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 26.32,
+      "pct_long": NaN
     }
   ],
   "KTB|2025-12-09": [
@@ -88626,6 +88958,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 174.0,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 178.0,
       "pct_long": NaN
     }
   ],
@@ -92517,6 +92855,12 @@
       "date": "2026-12-02",
       "open": 40.39,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 40.4,
+      "pct_long": NaN
     }
   ],
   "LION|2025-12-23": [
@@ -93086,6 +93430,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 11.83,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 11.4,
       "pct_long": NaN
     }
   ],
@@ -97169,6 +97519,14 @@
       "pct_long": NaN
     }
   ],
+  "MAAS|2026-12-02": [
+    {
+      "close": 14.47,
+      "date": "2026-12-03",
+      "open": 12.51,
+      "pct_long": 15.67
+    }
+  ],
   "MAIN|2026-04-16": [
     {
       "close": 54.82,
@@ -99547,6 +99905,14 @@
       "date": "2026-10-13",
       "open": 379.5,
       "pct_long": NaN
+    }
+  ],
+  "MDB|2026-12-02": [
+    {
+      "close": 260.02,
+      "date": "2026-12-03",
+      "open": 268.44,
+      "pct_long": -3.14
     }
   ],
   "MDGL|2026-01-09": [
@@ -105911,6 +106277,12 @@
       "date": "2026-12-02",
       "open": 47.4,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 49.2,
+      "pct_long": NaN
     }
   ],
   "MYRG|2026-04-30": [
@@ -105979,6 +106351,14 @@
       "date": "2026-05-15",
       "open": 459.94,
       "pct_long": 1.63
+    }
+  ],
+  "M|2026-12-02": [
+    {
+      "close": 20.44,
+      "date": "2026-12-03",
+      "open": 20.81,
+      "pct_long": -1.78
     }
   ],
   "NAVN|2025-12-16": [
@@ -109189,6 +109569,12 @@
       "date": "2026-12-02",
       "open": 5.75,
       "pct_long": 0.7
+    },
+    {
+      "close": 5.36,
+      "date": "2026-12-03",
+      "open": 5.7,
+      "pct_long": -5.95
     }
   ],
   "NN|2026-03-30": [
@@ -110779,6 +111165,12 @@
       "date": "2026-12-02",
       "open": 46.95,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 46.39,
+      "pct_long": NaN
     }
   ],
   "NTRA|2026-11-05": [
@@ -111243,6 +111635,20 @@
       "date": "2026-12-02",
       "open": 27.13,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 31.51,
+      "pct_long": NaN
+    }
+  ],
+  "NTSK|2026-12-02": [
+    {
+      "close": 37.03,
+      "date": "2026-12-03",
+      "open": 31.51,
+      "pct_long": 17.52
     }
   ],
   "NUVB|2025-11-19": [
@@ -111960,6 +112366,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 153.07,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 146.12,
       "pct_long": NaN
     }
   ],
@@ -113391,6 +113803,14 @@
       "pct_long": NaN
     }
   ],
+  "NWL|2026-12-02": [
+    {
+      "close": 6.68,
+      "date": "2026-12-03",
+      "open": 6.86,
+      "pct_long": -2.69
+    }
+  ],
   "NXT|2026-04-13": [
     {
       "close": 114.92,
@@ -114533,6 +114953,12 @@
       "date": "2026-12-02",
       "open": 202.78,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 229.57,
+      "pct_long": NaN
     }
   ],
   "OKTA|2026-12-01": [
@@ -114541,6 +114967,12 @@
       "date": "2026-12-02",
       "open": 202.78,
       "pct_long": 3.73
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 229.57,
+      "pct_long": NaN
     }
   ],
   "OLMA|2025-12-10": [
@@ -118745,6 +119177,12 @@
       "date": "2026-12-02",
       "open": 392.42,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 446.21,
+      "pct_long": NaN
     }
   ],
   "PARR|2026-07-08": [
@@ -120613,6 +121051,12 @@
       "date": "2026-12-02",
       "open": 36.79,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 41.06,
+      "pct_long": NaN
     }
   ],
   "PCG|2026-08-31": [
@@ -120961,6 +121405,12 @@
       "date": "2026-12-02",
       "open": 49.81,
       "pct_long": 2.15
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 50.7,
+      "pct_long": NaN
     }
   ],
   "PDD|2026-05-27": [
@@ -121078,6 +121528,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 88.46,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 85.1,
       "pct_long": NaN
     }
   ],
@@ -123991,6 +124447,12 @@
       "date": "2026-12-02",
       "open": 7.91,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 8.11,
+      "pct_long": NaN
     }
   ],
   "PLBL|2026-11-19": [
@@ -124041,6 +124503,12 @@
       "date": "2026-12-02",
       "open": 7.91,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 8.11,
+      "pct_long": NaN
     }
   ],
   "PLBL|2026-11-23": [
@@ -124078,6 +124546,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 7.91,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 8.11,
       "pct_long": NaN
     }
   ],
@@ -130967,6 +131441,12 @@
       "date": "2026-12-02",
       "open": 75.93,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 78.04,
+      "pct_long": NaN
     }
   ],
   "QS|2025-11-03": [
@@ -132477,6 +132957,12 @@
       "date": "2026-12-02",
       "open": 99.52,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 106.54,
+      "pct_long": NaN
     }
   ],
   "RBRK|2026-12-01": [
@@ -132485,6 +132971,12 @@
       "date": "2026-12-02",
       "open": 99.52,
       "pct_long": 2.5
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 106.54,
+      "pct_long": NaN
     }
   ],
   "RCL|2026-01-29": [
@@ -139849,6 +140341,12 @@
       "date": "2026-12-02",
       "open": 152.05,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 155.71,
+      "pct_long": NaN
     }
   ],
   "RXO|2026-02-12": [
@@ -145581,6 +146079,12 @@
       "date": "2026-12-02",
       "open": 16.28,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 15.8,
+      "pct_long": NaN
     }
   ],
   "SLNO|2025-11-05": [
@@ -146459,6 +146963,12 @@
       "date": "2026-12-02",
       "open": 16.33,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 16.42,
+      "pct_long": NaN
     }
   ],
   "SLS|2026-11-19": [
@@ -146509,6 +147019,12 @@
       "date": "2026-12-02",
       "open": 16.33,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 16.42,
+      "pct_long": NaN
     }
   ],
   "SLS|2026-12-01": [
@@ -146517,6 +147033,12 @@
       "date": "2026-12-02",
       "open": 16.33,
       "pct_long": 2.05
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 16.42,
+      "pct_long": NaN
     }
   ],
   "SMCI|2026-02-04": [
@@ -147259,6 +147781,12 @@
       "date": "2026-12-02",
       "open": 24.15,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 27.32,
+      "pct_long": NaN
     }
   ],
   "SMMT|2026-11-30": [
@@ -147273,6 +147801,20 @@
       "date": "2026-12-02",
       "open": 24.15,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 27.32,
+      "pct_long": NaN
+    }
+  ],
+  "SMMT|2026-12-02": [
+    {
+      "close": 28.32,
+      "date": "2026-12-03",
+      "open": 27.32,
+      "pct_long": 3.66
     }
   ],
   "SMR|2025-11-25": [
@@ -148120,6 +148662,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 103.63,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 109.39,
       "pct_long": NaN
     }
   ],
@@ -149019,6 +149567,18 @@
       "date": "2026-12-01",
       "open": 89.56,
       "pct_long": NaN
+    },
+    {
+      "close": 90.07,
+      "date": "2026-12-02",
+      "open": 89.0,
+      "pct_long": 1.2
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 93.76,
+      "pct_long": NaN
     }
   ],
   "SNEX|2026-06-29": [
@@ -149204,6 +149764,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 38.18,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 38.02,
       "pct_long": NaN
     }
   ],
@@ -156265,6 +156831,12 @@
       "date": "2026-12-02",
       "open": 47.55,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 51.04,
+      "pct_long": NaN
     }
   ],
   "TERN|2025-11-17": [
@@ -161415,6 +161987,12 @@
       "date": "2026-12-02",
       "open": 10.55,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 10.3,
+      "pct_long": NaN
     }
   ],
   "TU|2026-11-23": [
@@ -161452,6 +162030,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 10.55,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 10.3,
       "pct_long": NaN
     }
   ],
@@ -164415,6 +164999,12 @@
       "date": "2026-12-02",
       "open": 13.95,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 14.05,
+      "pct_long": NaN
     }
   ],
   "UNF|2025-12-22": [
@@ -164811,6 +165401,12 @@
       "date": "2026-12-02",
       "open": 354.2,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 360.27,
+      "pct_long": NaN
     }
   ],
   "UPS|2026-05-04": [
@@ -165109,6 +165705,12 @@
       "date": "2026-12-02",
       "open": 72.02,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 70.2,
+      "pct_long": NaN
     }
   ],
   "URBN|2026-11-30": [
@@ -165122,6 +165724,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 72.02,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 70.2,
       "pct_long": NaN
     }
   ],
@@ -168277,6 +168885,12 @@
       "date": "2026-12-02",
       "open": 34.54,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 36.5,
+      "pct_long": NaN
     }
   ],
   "VERA|2026-11-27": [
@@ -168296,6 +168910,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 34.54,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 36.5,
       "pct_long": NaN
     }
   ],
@@ -168378,6 +168998,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 20.72,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 19.81,
       "pct_long": NaN
     }
   ],
@@ -171459,6 +172085,12 @@
       "date": "2026-12-02",
       "open": 525.75,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 535.83,
+      "pct_long": NaN
     }
   ],
   "VRT|2026-02-11": [
@@ -172269,6 +172901,12 @@
       "date": "2026-12-02",
       "open": 26.16,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 25.73,
+      "pct_long": NaN
     }
   ],
   "VST|2026-03-20": [
@@ -172522,6 +173160,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 37.67,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 38.5,
       "pct_long": NaN
     }
   ],
@@ -173903,6 +174547,12 @@
       "date": "2026-12-02",
       "open": 66.83,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 66.37,
+      "pct_long": NaN
     }
   ],
   "WK|2026-05-11": [
@@ -174837,6 +175487,12 @@
       "date": "2026-12-02",
       "open": 23.68,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 23.1,
+      "pct_long": NaN
     }
   ],
   "WRD|2025-11-04": [
@@ -175022,6 +175678,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 198.71,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 189.88,
       "pct_long": NaN
     }
   ],
@@ -177967,6 +178629,12 @@
       "date": "2026-12-02",
       "open": 16.6,
       "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 16.5,
+      "pct_long": NaN
     }
   ],
   "XXI|2026-08-20": [
@@ -178870,6 +179538,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 51.63,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 51.34,
       "pct_long": NaN
     }
   ],
@@ -180070,6 +180744,12 @@
       "close": NaN,
       "date": "2026-12-02",
       "open": 253.05,
+      "pct_long": NaN
+    },
+    {
+      "close": NaN,
+      "date": "2026-12-03",
+      "open": 289.3,
       "pct_long": NaN
     }
   ],
