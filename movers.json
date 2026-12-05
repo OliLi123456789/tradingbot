@@ -29209,5 +29209,112 @@
       }
     ],
     "scraped_at": "2026-12-03T20:34:03.851831-05:00"
+  },
+  "2026-12-04": {
+    "gainers": [
+      {
+        "change": "+84.04",
+        "change_pts": null,
+        "close": null,
+        "name": "Modexus Solutions, Inc.",
+        "open": null,
+        "pct_change": "+56.78%",
+        "price": "",
+        "symbol": "MOD"
+      },
+      {
+        "change": "+12.35",
+        "change_pts": null,
+        "close": null,
+        "name": "AtriCure, Inc.",
+        "open": null,
+        "pct_change": "+23.18%",
+        "price": "",
+        "symbol": "ATRC"
+      },
+      {
+        "change": "+5.36",
+        "change_pts": null,
+        "close": null,
+        "name": "SentinelOne, Inc.",
+        "open": null,
+        "pct_change": "+20.17%",
+        "price": "",
+        "symbol": "S"
+      },
+      {
+        "change": "+11.06",
+        "change_pts": null,
+        "close": null,
+        "name": "DocuSign, Inc.",
+        "open": null,
+        "pct_change": "+14.41%",
+        "price": "",
+        "symbol": "DOCU"
+      },
+      {
+        "change": "+1.59",
+        "change_pts": null,
+        "close": null,
+        "name": "Ardent Health, Inc.",
+        "open": null,
+        "pct_change": "+9.79%",
+        "price": "",
+        "symbol": "ARDT"
+      }
+    ],
+    "losers": [
+      {
+        "change": "-45.97",
+        "change_pts": null,
+        "close": null,
+        "name": "Freedom Holdings Corp.",
+        "open": null,
+        "pct_change": "-26.18%",
+        "price": "",
+        "symbol": "FRHC"
+      },
+      {
+        "change": "-26.18",
+        "change_pts": null,
+        "close": null,
+        "name": "Cerebras Systems Inc.",
+        "open": null,
+        "pct_change": "-20.45%",
+        "price": "",
+        "symbol": "CBRS"
+      },
+      {
+        "change": "-2.09",
+        "change_pts": null,
+        "close": null,
+        "name": "TeraWulf Inc.",
+        "open": null,
+        "pct_change": "-16.22%",
+        "price": "",
+        "symbol": "WULF"
+      },
+      {
+        "change": "-8.16",
+        "change_pts": null,
+        "close": null,
+        "name": "CoreWeave, Inc.",
+        "open": null,
+        "pct_change": "-14.94%",
+        "price": "",
+        "symbol": "CRWV"
+      },
+      {
+        "change": "-1.73",
+        "change_pts": null,
+        "close": null,
+        "name": "Galaxy Digital",
+        "open": null,
+        "pct_change": "-14.69%",
+        "price": "",
+        "symbol": "GLXY"
+      }
+    ],
+    "scraped_at": "2026-12-04T20:14:28.427762-05:00"
   }
 }
