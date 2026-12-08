@@ -29316,5 +29316,112 @@
       }
     ],
     "scraped_at": "2026-12-04T20:14:28.427762-05:00"
+  },
+  "2026-12-07": {
+    "gainers": [
+      {
+        "change": "+103.72",
+        "change_pts": null,
+        "close": null,
+        "name": "Ace Green Holdings, Inc.",
+        "open": null,
+        "pct_change": "+463.45%",
+        "price": "",
+        "symbol": "AGXI"
+      },
+      {
+        "change": "+47.41",
+        "change_pts": null,
+        "close": null,
+        "name": "Modexus Solutions, Inc.",
+        "open": null,
+        "pct_change": "+33.25%",
+        "price": "",
+        "symbol": "MOD"
+      },
+      {
+        "change": "+2.40",
+        "change_pts": null,
+        "close": null,
+        "name": "Bullish",
+        "open": null,
+        "pct_change": "+13.71%",
+        "price": "",
+        "symbol": "BLSH"
+      },
+      {
+        "change": "+9.32",
+        "change_pts": null,
+        "close": null,
+        "name": "Merit Medical Systems, Inc.",
+        "open": null,
+        "pct_change": "+11.26%",
+        "price": "",
+        "symbol": "MMSI"
+      },
+      {
+        "change": "+1.14",
+        "change_pts": null,
+        "close": null,
+        "name": "Brighthouse Financial, Inc.",
+        "open": null,
+        "pct_change": "+9.61%",
+        "price": "",
+        "symbol": "BHFAP"
+      }
+    ],
+    "losers": [
+      {
+        "change": "-13.19",
+        "change_pts": null,
+        "close": null,
+        "name": "Cogent Biosciences, Inc.",
+        "open": null,
+        "pct_change": "-32.98%",
+        "price": "",
+        "symbol": "COGT"
+      },
+      {
+        "change": "-7.88",
+        "change_pts": null,
+        "close": null,
+        "name": "Brighthouse Financial, Inc.",
+        "open": null,
+        "pct_change": "-18.00%",
+        "price": "",
+        "symbol": "BHF"
+      },
+      {
+        "change": "-5.32",
+        "change_pts": null,
+        "close": null,
+        "name": "Parabilis Medicines, Inc.",
+        "open": null,
+        "pct_change": "-12.70%",
+        "price": "",
+        "symbol": "PBLS"
+      },
+      {
+        "change": "-12.44",
+        "change_pts": null,
+        "close": null,
+        "name": "Sandisk Corporation",
+        "open": null,
+        "pct_change": "-12.14%",
+        "price": "",
+        "symbol": "SNDK"
+      },
+      {
+        "change": "-68.36",
+        "change_pts": null,
+        "close": null,
+        "name": "Dillard's, Inc.",
+        "open": null,
+        "pct_change": "-11.86%",
+        "price": "",
+        "symbol": "DDS"
+      }
+    ],
+    "scraped_at": "2026-12-07T20:15:07.829653-05:00"
   }
 }
