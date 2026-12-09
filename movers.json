@@ -29423,5 +29423,112 @@
       }
     ],
     "scraped_at": "2026-12-07T20:15:07.829653-05:00"
+  },
+  "2026-12-08": {
+    "gainers": [
+      {
+        "change": "+62.25",
+        "change_pts": null,
+        "close": null,
+        "name": "Modexus Solutions, Inc.",
+        "open": null,
+        "pct_change": "+32.93%",
+        "price": "",
+        "symbol": "MOD"
+      },
+      {
+        "change": "+22.67",
+        "change_pts": null,
+        "close": null,
+        "name": "AeroVironment, Inc.",
+        "open": null,
+        "pct_change": "+22.76%",
+        "price": "",
+        "symbol": "AVAV"
+      },
+      {
+        "change": "+32.25",
+        "change_pts": null,
+        "close": null,
+        "name": "Freedom Holdings Corp.",
+        "open": null,
+        "pct_change": "+22.55%",
+        "price": "",
+        "symbol": "FRHC"
+      },
+      {
+        "change": "+3.20",
+        "change_pts": null,
+        "close": 7243.25,
+        "name": "Manchester United plc",
+        "open": null,
+        "pct_change": "+15.02%",
+        "price": "",
+        "symbol": "MANU"
+      },
+      {
+        "change": "+7.03",
+        "change_pts": null,
+        "close": null,
+        "name": "United Natural Foods, Inc.",
+        "open": null,
+        "pct_change": "+14.45%",
+        "price": "",
+        "symbol": "UNFI"
+      }
+    ],
+    "losers": [
+      {
+        "change": "-56.59",
+        "change_pts": null,
+        "close": null,
+        "name": "Ace Green Holdings, Inc.",
+        "open": null,
+        "pct_change": "-43.53%",
+        "price": "",
+        "symbol": "AGXI"
+      },
+      {
+        "change": "-13.04",
+        "change_pts": null,
+        "close": null,
+        "name": "Cogent Biosciences, Inc.",
+        "open": null,
+        "pct_change": "-33.90%",
+        "price": "",
+        "symbol": "COGT"
+      },
+      {
+        "change": "-4.54",
+        "change_pts": null,
+        "close": null,
+        "name": "Parabilis Medicines, Inc.",
+        "open": null,
+        "pct_change": "-12.42%",
+        "price": "",
+        "symbol": "PBLS"
+      },
+      {
+        "change": "-3.29",
+        "change_pts": null,
+        "close": null,
+        "name": "Summit Therapeutics Inc.",
+        "open": null,
+        "pct_change": "-11.55%",
+        "price": "",
+        "symbol": "SMMT"
+      },
+      {
+        "change": "-6.91",
+        "change_pts": null,
+        "close": null,
+        "name": "Cytokinetics, Incorporated",
+        "open": null,
+        "pct_change": "-11.47%",
+        "price": "",
+        "symbol": "CYTK"
+      }
+    ],
+    "scraped_at": "2026-12-08T20:14:37.937105-05:00"
   }
 }
