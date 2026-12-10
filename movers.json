@@ -29530,5 +29530,112 @@
       }
     ],
     "scraped_at": "2026-12-08T20:14:37.937105-05:00"
+  },
+  "2026-12-09": {
+    "gainers": [
+      {
+        "change": "+31.39",
+        "change_pts": null,
+        "close": null,
+        "name": "MBX Biosciences, Inc.",
+        "open": null,
+        "pct_change": "+64.07%",
+        "price": "",
+        "symbol": "MBX"
+      },
+      {
+        "change": "+33.48",
+        "change_pts": null,
+        "close": 7252.25,
+        "name": "AeroVironment, Inc.",
+        "open": null,
+        "pct_change": "+32.00%",
+        "price": "",
+        "symbol": "AVAV"
+      },
+      {
+        "change": "+6.09",
+        "change_pts": null,
+        "close": null,
+        "name": "Chewy, Inc.",
+        "open": null,
+        "pct_change": "+29.61%",
+        "price": "",
+        "symbol": "CHWY"
+      },
+      {
+        "change": "+45.43",
+        "change_pts": null,
+        "close": null,
+        "name": "Modexus Solutions, Inc.",
+        "open": null,
+        "pct_change": "+22.21%",
+        "price": "",
+        "symbol": "MOD"
+      },
+      {
+        "change": "+17.51",
+        "change_pts": null,
+        "close": null,
+        "name": "Dianthus Therapeutics, Inc.",
+        "open": null,
+        "pct_change": "+21.59%",
+        "price": "",
+        "symbol": "DNTH"
+      }
+    ],
+    "losers": [
+      {
+        "change": "-12.02",
+        "change_pts": null,
+        "close": null,
+        "name": "JFrog Ltd.",
+        "open": null,
+        "pct_change": "-10.03%",
+        "price": "",
+        "symbol": "FROG"
+      },
+      {
+        "change": "-21.24",
+        "change_pts": null,
+        "close": null,
+        "name": "Adobe Inc.",
+        "open": null,
+        "pct_change": "-9.63%",
+        "price": "",
+        "symbol": "ADBE"
+      },
+      {
+        "change": "-8.71",
+        "change_pts": null,
+        "close": null,
+        "name": "Ormat Technologies, Inc.",
+        "open": null,
+        "pct_change": "-9.61%",
+        "price": "",
+        "symbol": "ORA"
+      },
+      {
+        "change": "-4.59",
+        "change_pts": null,
+        "close": null,
+        "name": "John Wiley & Sons, Inc.",
+        "open": null,
+        "pct_change": "-8.61%",
+        "price": "",
+        "symbol": "WLY"
+      },
+      {
+        "change": "-9.79",
+        "change_pts": null,
+        "close": null,
+        "name": "Rubrik, Inc.",
+        "open": null,
+        "pct_change": "-8.17%",
+        "price": "",
+        "symbol": "RBRK"
+      }
+    ],
+    "scraped_at": "2026-12-09T20:21:21.485107-05:00"
   }
 }
