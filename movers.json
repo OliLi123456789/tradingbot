@@ -29637,5 +29637,112 @@
       }
     ],
     "scraped_at": "2026-12-09T20:21:21.485107-05:00"
+  },
+  "2026-12-10": {
+    "gainers": [
+      {
+        "change": "+4.58",
+        "change_pts": null,
+        "close": null,
+        "name": "Viking Therapeutics, Inc.",
+        "open": null,
+        "pct_change": "+13.10%",
+        "price": "",
+        "symbol": "VKTX"
+      },
+      {
+        "change": "+1.48",
+        "change_pts": null,
+        "close": null,
+        "name": "Maase Inc.",
+        "open": null,
+        "pct_change": "+9.92%",
+        "price": "",
+        "symbol": "MAAS"
+      },
+      {
+        "change": "+0.52",
+        "change_pts": null,
+        "close": null,
+        "name": "XPeng Inc.",
+        "open": null,
+        "pct_change": "+6.52%",
+        "price": "",
+        "symbol": "XPEV"
+      },
+      {
+        "change": "+0.42",
+        "change_pts": null,
+        "close": null,
+        "name": "Skydance Corporation",
+        "open": null,
+        "pct_change": "+6.51%",
+        "price": "",
+        "symbol": "SKYD"
+      },
+      {
+        "change": "+0.55",
+        "change_pts": null,
+        "close": null,
+        "name": "DS Smith plc",
+        "open": null,
+        "pct_change": "+5.60%",
+        "price": "",
+        "symbol": "SMDS"
+      }
+    ],
+    "losers": [
+      {
+        "change": "-7.53",
+        "change_pts": null,
+        "close": null,
+        "name": "Birkenstock Holding plc",
+        "open": null,
+        "pct_change": "-23.17%",
+        "price": "",
+        "symbol": "BIRK"
+      },
+      {
+        "change": "-0.86",
+        "change_pts": null,
+        "close": null,
+        "name": "Uranium Energy Corp.",
+        "open": null,
+        "pct_change": "-14.33%",
+        "price": "",
+        "symbol": "UEC"
+      },
+      {
+        "change": "-3.43",
+        "change_pts": null,
+        "close": null,
+        "name": "GameStop Corp.",
+        "open": null,
+        "pct_change": "-13.54%",
+        "price": "",
+        "symbol": "GME"
+      },
+      {
+        "change": "-21.59",
+        "change_pts": null,
+        "close": null,
+        "name": "Powell Industries, Inc.",
+        "open": null,
+        "pct_change": "-12.89%",
+        "price": "",
+        "symbol": "POWL"
+      },
+      {
+        "change": "-7.76",
+        "change_pts": null,
+        "close": null,
+        "name": "Tempus AI, Inc.",
+        "open": null,
+        "pct_change": "-12.47%",
+        "price": "",
+        "symbol": "TEM"
+      }
+    ],
+    "scraped_at": "2026-12-10T20:20:40.181346-05:00"
   }
 }
