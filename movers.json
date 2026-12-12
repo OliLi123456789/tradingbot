@@ -29744,5 +29744,112 @@
       }
     ],
     "scraped_at": "2026-12-10T20:20:40.181346-05:00"
+  },
+  "2026-12-11": {
+    "gainers": [
+      {
+        "change": "+4.54",
+        "change_pts": null,
+        "close": null,
+        "name": "Treeline Biosciences, Inc.",
+        "open": null,
+        "pct_change": "+17.12%",
+        "price": "",
+        "symbol": "TRLN"
+      },
+      {
+        "change": "+1.34",
+        "change_pts": null,
+        "close": null,
+        "name": "IQM Quantum Computers Oyj",
+        "open": null,
+        "pct_change": "+15.67%",
+        "price": "",
+        "symbol": "IQMX"
+      },
+      {
+        "change": "+1.23",
+        "change_pts": null,
+        "close": null,
+        "name": "Frontier Group Holdings, Inc.",
+        "open": null,
+        "pct_change": "+15.28%",
+        "price": "",
+        "symbol": "ULCC"
+      },
+      {
+        "change": "+1.34",
+        "change_pts": null,
+        "close": null,
+        "name": "Agility Robotics, Inc.",
+        "open": null,
+        "pct_change": "+14.72%",
+        "price": "",
+        "symbol": "AGLT"
+      },
+      {
+        "change": "+7.01",
+        "change_pts": null,
+        "close": null,
+        "name": "MakeMyTrip Limited",
+        "open": null,
+        "pct_change": "+13.17%",
+        "price": "",
+        "symbol": "MMYT"
+      }
+    ],
+    "losers": [
+      {
+        "change": "-4.36",
+        "change_pts": null,
+        "close": null,
+        "name": "GameStop Corp.",
+        "open": null,
+        "pct_change": "-17.28%",
+        "price": "",
+        "symbol": "GME"
+      },
+      {
+        "change": "-4.31",
+        "change_pts": null,
+        "close": null,
+        "name": "National Beverage Corp.",
+        "open": null,
+        "pct_change": "-10.88%",
+        "price": "",
+        "symbol": "FIZZ"
+      },
+      {
+        "change": "-1.48",
+        "change_pts": null,
+        "close": null,
+        "name": "IREN Limited",
+        "open": null,
+        "pct_change": "-10.77%",
+        "price": "",
+        "symbol": "IREN"
+      },
+      {
+        "change": "-1.19",
+        "change_pts": null,
+        "close": null,
+        "name": "Sasol Limited",
+        "open": null,
+        "pct_change": "-10.09%",
+        "price": "",
+        "symbol": "SSL"
+      },
+      {
+        "change": "-4.46",
+        "change_pts": null,
+        "close": null,
+        "name": "Matador Resources Company",
+        "open": null,
+        "pct_change": "-9.45%",
+        "price": "",
+        "symbol": "MTDR"
+      }
+    ],
+    "scraped_at": "2026-12-11T20:19:16.506371-05:00"
   }
 }
