@@ -29851,5 +29851,112 @@
       }
     ],
     "scraped_at": "2026-12-11T20:19:16.506371-05:00"
+  },
+  "2026-12-14": {
+    "gainers": [
+      {
+        "change": "+2.23",
+        "change_pts": null,
+        "close": null,
+        "name": "IQM Quantum Computers Oyj",
+        "open": null,
+        "pct_change": "+23.82%",
+        "price": "",
+        "symbol": "IQMX"
+      },
+      {
+        "change": "+6.47",
+        "change_pts": null,
+        "close": null,
+        "name": "Braveheart Bio, Inc.",
+        "open": null,
+        "pct_change": "+23.50%",
+        "price": "",
+        "symbol": "BRVE"
+      },
+      {
+        "change": "+13.44",
+        "change_pts": null,
+        "close": null,
+        "name": "Oruka Therapeutics, Inc.",
+        "open": null,
+        "pct_change": "+14.29%",
+        "price": "",
+        "symbol": "ORKA"
+      },
+      {
+        "change": "+1.83",
+        "change_pts": null,
+        "close": null,
+        "name": "Maase Inc.",
+        "open": null,
+        "pct_change": "+12.06%",
+        "price": "",
+        "symbol": "MAAS"
+      },
+      {
+        "change": "+3.25",
+        "change_pts": null,
+        "close": null,
+        "name": "Perimeter Group Inc.",
+        "open": null,
+        "pct_change": "+11.50%",
+        "price": "",
+        "symbol": "PRM"
+      }
+    ],
+    "losers": [
+      {
+        "change": "-0.94",
+        "change_pts": null,
+        "close": null,
+        "name": "USA Rare Earth, Inc.",
+        "open": null,
+        "pct_change": "-14.71%",
+        "price": "",
+        "symbol": "USAR"
+      },
+      {
+        "change": "-2.41",
+        "change_pts": null,
+        "close": null,
+        "name": "SELLAS Life Sciences Group, Inc.",
+        "open": null,
+        "pct_change": "-14.55%",
+        "price": "",
+        "symbol": "SLS"
+      },
+      {
+        "change": "-11.74",
+        "change_pts": null,
+        "close": null,
+        "name": "United States Lime & Minerals, Inc.",
+        "open": null,
+        "pct_change": "-10.51%",
+        "price": "",
+        "symbol": "USLM"
+      },
+      {
+        "change": "-3.28",
+        "change_pts": null,
+        "close": null,
+        "name": "Lakefront Biotherapeutics NV",
+        "open": null,
+        "pct_change": "-9.30%",
+        "price": "",
+        "symbol": "LKFT"
+      },
+      {
+        "change": "-20.67",
+        "change_pts": null,
+        "close": null,
+        "name": "Take-Two Interactive Software, Inc.",
+        "open": null,
+        "pct_change": "-8.91%",
+        "price": "",
+        "symbol": "TTWO"
+      }
+    ],
+    "scraped_at": "2026-12-14T20:19:28.870992-05:00"
   }
 }
