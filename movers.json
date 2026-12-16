@@ -29958,5 +29958,112 @@
       }
     ],
     "scraped_at": "2026-12-14T20:19:28.870992-05:00"
+  },
+  "2026-12-15": {
+    "gainers": [
+      {
+        "change": "+3.33",
+        "change_pts": null,
+        "close": null,
+        "name": "Relay Therapeutics, Inc.",
+        "open": null,
+        "pct_change": "+16.99%",
+        "price": "",
+        "symbol": "RLAY"
+      },
+      {
+        "change": "+17.45",
+        "change_pts": null,
+        "close": null,
+        "name": "Veradermics, Incorporated",
+        "open": null,
+        "pct_change": "+13.55%",
+        "price": "",
+        "symbol": "MANE"
+      },
+      {
+        "change": "+33.96",
+        "change_pts": null,
+        "close": null,
+        "name": "Cloudflare, Inc.",
+        "open": null,
+        "pct_change": "+10.90%",
+        "price": "",
+        "symbol": "NET"
+      },
+      {
+        "change": "+5.58",
+        "change_pts": null,
+        "close": null,
+        "name": "Worthington Enterprises, Inc.",
+        "open": null,
+        "pct_change": "+10.14%",
+        "price": "",
+        "symbol": "WOR"
+      },
+      {
+        "change": "+1.04",
+        "change_pts": null,
+        "close": null,
+        "name": "IQM Quantum Computers Oyj",
+        "open": null,
+        "pct_change": "+9.24%",
+        "price": "",
+        "symbol": "IQMX"
+      }
+    ],
+    "losers": [
+      {
+        "change": "-2.79",
+        "change_pts": null,
+        "close": null,
+        "name": "SELLAS Life Sciences Group, Inc.",
+        "open": null,
+        "pct_change": "-19.74%",
+        "price": "",
+        "symbol": "SLS"
+      },
+      {
+        "change": "-6.26",
+        "change_pts": null,
+        "close": null,
+        "name": "Virtu Financial, Inc.",
+        "open": null,
+        "pct_change": "-11.28%",
+        "price": "",
+        "symbol": "VIRT"
+      },
+      {
+        "change": "-2.48",
+        "change_pts": null,
+        "close": null,
+        "name": "Warby Parker Inc.",
+        "open": null,
+        "pct_change": "-11.11%",
+        "price": "",
+        "symbol": "WRBY"
+      },
+      {
+        "change": "-1.13",
+        "change_pts": null,
+        "close": null,
+        "name": "Brookdale Senior Living Inc.",
+        "open": null,
+        "pct_change": "-11.07%",
+        "price": "",
+        "symbol": "BKD"
+      },
+      {
+        "change": "-1.31",
+        "change_pts": null,
+        "close": null,
+        "name": "Albertsons Companies, Inc.",
+        "open": null,
+        "pct_change": "-10.99%",
+        "price": "",
+        "symbol": "ACI"
+      }
+    ],
+    "scraped_at": "2026-12-15T20:14:12.775260-05:00"
   }
 }
