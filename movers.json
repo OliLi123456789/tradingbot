@@ -30065,5 +30065,112 @@
       }
     ],
     "scraped_at": "2026-12-15T20:14:12.775260-05:00"
+  },
+  "2026-12-16": {
+    "gainers": [
+      {
+        "change": "+14.26",
+        "change_pts": null,
+        "close": null,
+        "name": "Alkermes plc",
+        "open": null,
+        "pct_change": "+26.71%",
+        "price": "",
+        "symbol": "ALKS"
+      },
+      {
+        "change": "+10.27",
+        "change_pts": null,
+        "close": null,
+        "name": "Xenon Pharmaceuticals Inc.",
+        "open": null,
+        "pct_change": "+24.26%",
+        "price": "",
+        "symbol": "XENE"
+      },
+      {
+        "change": "+3.07",
+        "change_pts": null,
+        "close": null,
+        "name": "Fervo Energy Company",
+        "open": null,
+        "pct_change": "+22.74%",
+        "price": "",
+        "symbol": "FRVO"
+      },
+      {
+        "change": "+50.55",
+        "change_pts": null,
+        "close": null,
+        "name": "Jabil Inc.",
+        "open": null,
+        "pct_change": "+21.28%",
+        "price": "",
+        "symbol": "JBL"
+      },
+      {
+        "change": "+9.84",
+        "change_pts": null,
+        "close": null,
+        "name": "Worthington Enterprises, Inc.",
+        "open": null,
+        "pct_change": "+18.12%",
+        "price": "",
+        "symbol": "WOR"
+      }
+    ],
+    "losers": [
+      {
+        "change": "-1.16",
+        "change_pts": null,
+        "close": null,
+        "name": "First Majestic Silver Corp.",
+        "open": null,
+        "pct_change": "-9.85%",
+        "price": "",
+        "symbol": "AG"
+      },
+      {
+        "change": "-6.11",
+        "change_pts": null,
+        "close": null,
+        "name": "Lennar Corporation",
+        "open": null,
+        "pct_change": "-8.55%",
+        "price": "",
+        "symbol": "LEN"
+      },
+      {
+        "change": "-32.72",
+        "change_pts": null,
+        "close": null,
+        "name": "Praxis Precision Medicines, Inc.",
+        "open": null,
+        "pct_change": "-8.42%",
+        "price": "",
+        "symbol": "PRAX"
+      },
+      {
+        "change": "-12.42",
+        "change_pts": null,
+        "close": null,
+        "name": "Axsome Therapeutics, Inc.",
+        "open": null,
+        "pct_change": "-8.26%",
+        "price": "",
+        "symbol": "AXSM"
+      },
+      {
+        "change": "-4.61",
+        "change_pts": null,
+        "close": null,
+        "name": "Lennar Corporation",
+        "open": null,
+        "pct_change": "-6.67%",
+        "price": "",
+        "symbol": "LEN-B"
+      }
+    ],
+    "scraped_at": "2026-12-16T20:13:27.966155-05:00"
   }
 }
