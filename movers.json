@@ -30172,5 +30172,112 @@
       }
     ],
     "scraped_at": "2026-12-16T20:13:27.966155-05:00"
+  },
+  "2026-12-17": {
+    "gainers": [
+      {
+        "change": "+2.20",
+        "change_pts": null,
+        "close": null,
+        "name": "Agility Robotics, Inc.",
+        "open": null,
+        "pct_change": "+21.40%",
+        "price": "",
+        "symbol": "AGLT"
+      },
+      {
+        "change": "+1.96",
+        "change_pts": null,
+        "close": null,
+        "name": "GDS Holdings Limited",
+        "open": null,
+        "pct_change": "+15.04%",
+        "price": "",
+        "symbol": "GDS"
+      },
+      {
+        "change": "+1.30",
+        "change_pts": null,
+        "close": null,
+        "name": "Galaxy Digital",
+        "open": null,
+        "pct_change": "+14.41%",
+        "price": "",
+        "symbol": "GLXY"
+      },
+      {
+        "change": "+6.90",
+        "change_pts": null,
+        "close": null,
+        "name": "CarMax, Inc.",
+        "open": null,
+        "pct_change": "+13.97%",
+        "price": "",
+        "symbol": "KMX"
+      },
+      {
+        "change": "+1.46",
+        "change_pts": null,
+        "close": null,
+        "name": "Bitmine Immersion Technologies, Inc.",
+        "open": null,
+        "pct_change": "+13.70%",
+        "price": "",
+        "symbol": "BMNR"
+      }
+    ],
+    "losers": [
+      {
+        "change": "-8.32",
+        "change_pts": null,
+        "close": null,
+        "name": "GRAIL, Inc.",
+        "open": null,
+        "pct_change": "-8.38%",
+        "price": "",
+        "symbol": "GRAL"
+      },
+      {
+        "change": "-1.33",
+        "change_pts": null,
+        "close": null,
+        "name": "First Advantage Corporation",
+        "open": null,
+        "pct_change": "-6.27%",
+        "price": "",
+        "symbol": "FA"
+      },
+      {
+        "change": "-3.72",
+        "change_pts": null,
+        "close": null,
+        "name": "Lennar Corporation",
+        "open": null,
+        "pct_change": "-5.32%",
+        "price": "",
+        "symbol": "LEN"
+      },
+      {
+        "change": "-1.54",
+        "change_pts": null,
+        "close": null,
+        "name": "Pilgrim's Pride Corporation",
+        "open": null,
+        "pct_change": "-5.16%",
+        "price": "",
+        "symbol": "PPC"
+      },
+      {
+        "change": "-30.29",
+        "change_pts": null,
+        "close": null,
+        "name": "Spotify Technology S.A.",
+        "open": null,
+        "pct_change": "-4.95%",
+        "price": "",
+        "symbol": "SPOT"
+      }
+    ],
+    "scraped_at": "2026-12-17T20:14:07.505984-05:00"
   }
 }
