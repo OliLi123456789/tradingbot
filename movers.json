@@ -30279,5 +30279,112 @@
       }
     ],
     "scraped_at": "2026-12-17T20:14:07.505984-05:00"
+  },
+  "2026-12-18": {
+    "gainers": [
+      {
+        "change": "+3.38",
+        "change_pts": null,
+        "close": null,
+        "name": "Liberty Global Ltd.",
+        "open": null,
+        "pct_change": "+24.29%",
+        "price": "",
+        "symbol": "LBTYB"
+      },
+      {
+        "change": "+2.26",
+        "change_pts": null,
+        "close": null,
+        "name": "Rigetti Computing, Inc.",
+        "open": null,
+        "pct_change": "+20.09%",
+        "price": "",
+        "symbol": "RGTI"
+      },
+      {
+        "change": "+8.74",
+        "change_pts": null,
+        "close": null,
+        "name": "Quantinuum Inc.",
+        "open": null,
+        "pct_change": "+15.01%",
+        "price": "",
+        "symbol": "QNT"
+      },
+      {
+        "change": "+1.14",
+        "change_pts": null,
+        "close": null,
+        "name": "D-Wave Quantum Inc.",
+        "open": null,
+        "pct_change": "+12.18%",
+        "price": "",
+        "symbol": "QBTS"
+      },
+      {
+        "change": "+2.28",
+        "change_pts": null,
+        "close": null,
+        "name": "Dana Incorporated",
+        "open": null,
+        "pct_change": "+12.15%",
+        "price": "",
+        "symbol": "DAN"
+      }
+    ],
+    "losers": [
+      {
+        "change": "-48.00",
+        "change_pts": null,
+        "close": null,
+        "name": "Praxis Precision Medicines, Inc.",
+        "open": null,
+        "pct_change": "-13.28%",
+        "price": "",
+        "symbol": "PRAX"
+      },
+      {
+        "change": "-12.40",
+        "change_pts": null,
+        "close": null,
+        "name": "Kodiak Sciences Inc.",
+        "open": null,
+        "pct_change": "-9.23%",
+        "price": "",
+        "symbol": "KOD"
+      },
+      {
+        "change": "-24.63",
+        "change_pts": null,
+        "close": null,
+        "name": "Huntington Ingalls Industries, Inc.",
+        "open": null,
+        "pct_change": "-8.29%",
+        "price": "",
+        "symbol": "HII"
+      },
+      {
+        "change": "-4.03",
+        "change_pts": null,
+        "close": null,
+        "name": "Xenon Pharmaceuticals Inc.",
+        "open": null,
+        "pct_change": "-7.17%",
+        "price": "",
+        "symbol": "XENE"
+      },
+      {
+        "change": "-2.82",
+        "change_pts": null,
+        "close": null,
+        "name": "Braveheart Bio, Inc.",
+        "open": null,
+        "pct_change": "-7.07%",
+        "price": "",
+        "symbol": "BRVE"
+      }
+    ],
+    "scraped_at": "2026-12-18T20:13:28.385522-05:00"
   }
 }
