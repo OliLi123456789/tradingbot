@@ -30386,5 +30386,112 @@
       }
     ],
     "scraped_at": "2026-12-18T20:13:28.385522-05:00"
+  },
+  "2026-12-21": {
+    "gainers": [
+      {
+        "change": "+2.59",
+        "change_pts": null,
+        "close": null,
+        "name": "Agility Robotics, Inc.",
+        "open": null,
+        "pct_change": "+19.20%",
+        "price": "",
+        "symbol": "AGLT"
+      },
+      {
+        "change": "+4.56",
+        "change_pts": null,
+        "close": null,
+        "name": "AST SpaceMobile, Inc.",
+        "open": null,
+        "pct_change": "+16.22%",
+        "price": "",
+        "symbol": "ASTS"
+      },
+      {
+        "change": "+2.36",
+        "change_pts": null,
+        "close": null,
+        "name": "Lyntris Inc.",
+        "open": null,
+        "pct_change": "+15.61%",
+        "price": "",
+        "symbol": "LYNX"
+      },
+      {
+        "change": "+2.56",
+        "change_pts": null,
+        "close": null,
+        "name": "HawkEye 360, Inc.",
+        "open": null,
+        "pct_change": "+12.54%",
+        "price": "",
+        "symbol": "HAWK"
+      },
+      {
+        "change": "+0.48",
+        "change_pts": null,
+        "close": null,
+        "name": "Ondas Inc.",
+        "open": null,
+        "pct_change": "+10.26%",
+        "price": "",
+        "symbol": "ONDS"
+      }
+    ],
+    "losers": [
+      {
+        "change": "-10.68",
+        "change_pts": null,
+        "close": null,
+        "name": "Viking Therapeutics, Inc.",
+        "open": null,
+        "pct_change": "-27.54%",
+        "price": "",
+        "symbol": "VKTX"
+      },
+      {
+        "change": "-7.76",
+        "change_pts": null,
+        "close": null,
+        "name": "The Vita Coco Company, Inc.",
+        "open": null,
+        "pct_change": "-12.32%",
+        "price": "",
+        "symbol": "COCO"
+      },
+      {
+        "change": "-7.67",
+        "change_pts": null,
+        "close": null,
+        "name": "MBX Biosciences, Inc.",
+        "open": null,
+        "pct_change": "-9.72%",
+        "price": "",
+        "symbol": "MBX"
+      },
+      {
+        "change": "-10.69",
+        "change_pts": null,
+        "close": null,
+        "name": "e.l.f. Beauty, Inc.",
+        "open": null,
+        "pct_change": "-9.56%",
+        "price": "",
+        "symbol": "ELF"
+      },
+      {
+        "change": "-20.09",
+        "change_pts": null,
+        "close": null,
+        "name": "Astera Labs, Inc.",
+        "open": null,
+        "pct_change": "-8.35%",
+        "price": "",
+        "symbol": "ALAB"
+      }
+    ],
+    "scraped_at": "2026-12-21T20:14:34.276887-05:00"
   }
 }
