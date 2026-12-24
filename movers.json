@@ -30600,5 +30600,112 @@
       }
     ],
     "scraped_at": "2026-12-22T20:13:18.231943-05:00"
+  },
+  "2026-12-23": {
+    "gainers": [
+      {
+        "change": "+3.36",
+        "change_pts": null,
+        "close": null,
+        "name": "Seabridge Gold Inc.",
+        "open": null,
+        "pct_change": "+15.61%",
+        "price": "",
+        "symbol": "SA"
+      },
+      {
+        "change": "+15.85",
+        "change_pts": null,
+        "close": null,
+        "name": "Anthropic, PBC",
+        "open": null,
+        "pct_change": "+11.50%",
+        "price": "",
+        "symbol": "ANT"
+      },
+      {
+        "change": "+5.54",
+        "change_pts": null,
+        "close": null,
+        "name": "ABIVAX Société Anonyme",
+        "open": null,
+        "pct_change": "+7.29%",
+        "price": "",
+        "symbol": "ABVX"
+      },
+      {
+        "change": "+3.00",
+        "change_pts": null,
+        "close": null,
+        "name": "Power Integrations, Inc.",
+        "open": null,
+        "pct_change": "+6.93%",
+        "price": "",
+        "symbol": "POWI"
+      },
+      {
+        "change": "+0.73",
+        "change_pts": null,
+        "close": null,
+        "name": "Applied Digital Corporation",
+        "open": null,
+        "pct_change": "+6.87%",
+        "price": "",
+        "symbol": "APLD"
+      }
+    ],
+    "losers": [
+      {
+        "change": "-3.90",
+        "change_pts": null,
+        "close": null,
+        "name": "Lycia Therapeutics, Inc.",
+        "open": null,
+        "pct_change": "-8.68%",
+        "price": "",
+        "symbol": "LYCA"
+      },
+      {
+        "change": "-2.49",
+        "change_pts": null,
+        "close": null,
+        "name": "Braveheart Bio, Inc.",
+        "open": null,
+        "pct_change": "-7.05%",
+        "price": "",
+        "symbol": "BRVE"
+      },
+      {
+        "change": "-4.04",
+        "change_pts": null,
+        "close": null,
+        "name": "Wix.com Ltd.",
+        "open": null,
+        "pct_change": "-6.67%",
+        "price": "",
+        "symbol": "WIX"
+      },
+      {
+        "change": "-0.97",
+        "change_pts": null,
+        "close": null,
+        "name": "Agility Robotics, Inc.",
+        "open": null,
+        "pct_change": "-6.13%",
+        "price": "",
+        "symbol": "AGLT"
+      },
+      {
+        "change": "-0.51",
+        "change_pts": null,
+        "close": null,
+        "name": "IHS Holding Limited",
+        "open": null,
+        "pct_change": "-5.99%",
+        "price": "",
+        "symbol": "IHS"
+      }
+    ],
+    "scraped_at": "2026-12-23T20:13:16.009484-05:00"
   }
 }
