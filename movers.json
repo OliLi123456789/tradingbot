@@ -30814,5 +30814,112 @@
       }
     ],
     "scraped_at": "2026-12-24T20:13:22.164792-05:00"
+  },
+  "2026-12-28": {
+    "gainers": [
+      {
+        "change": "+0.89",
+        "change_pts": null,
+        "close": null,
+        "name": "Netlist, Inc.",
+        "open": null,
+        "pct_change": "+16.76%",
+        "price": "",
+        "symbol": "NLST"
+      },
+      {
+        "change": "+0.80",
+        "change_pts": null,
+        "close": null,
+        "name": "USA Rare Earth, Inc.",
+        "open": null,
+        "pct_change": "+13.05%",
+        "price": "",
+        "symbol": "USAR"
+      },
+      {
+        "change": "+0.59",
+        "change_pts": null,
+        "close": null,
+        "name": "Polibeli Group Ltd",
+        "open": null,
+        "pct_change": "+8.13%",
+        "price": "",
+        "symbol": "PLBL"
+      },
+      {
+        "change": "+3.55",
+        "change_pts": null,
+        "close": null,
+        "name": "Clear Secure, Inc.",
+        "open": null,
+        "pct_change": "+6.51%",
+        "price": "",
+        "symbol": "YOU"
+      },
+      {
+        "change": "+7.32",
+        "change_pts": null,
+        "close": null,
+        "name": "Boot Barn Holdings, Inc.",
+        "open": null,
+        "pct_change": "+5.78%",
+        "price": "",
+        "symbol": "BOOT"
+      }
+    ],
+    "losers": [
+      {
+        "change": "-4.10",
+        "change_pts": null,
+        "close": null,
+        "name": "Maase Inc.",
+        "open": null,
+        "pct_change": "-16.87%",
+        "price": "",
+        "symbol": "MAAS"
+      },
+      {
+        "change": "-1.96",
+        "change_pts": null,
+        "close": null,
+        "name": "Agility Robotics, Inc.",
+        "open": null,
+        "pct_change": "-10.97%",
+        "price": "",
+        "symbol": "AGLT"
+      },
+      {
+        "change": "-1.08",
+        "change_pts": null,
+        "close": null,
+        "name": "Bilibili Inc.",
+        "open": null,
+        "pct_change": "-8.07%",
+        "price": "",
+        "symbol": "BILI"
+      },
+      {
+        "change": "-4.64",
+        "change_pts": null,
+        "close": null,
+        "name": "Quantinuum Inc.",
+        "open": null,
+        "pct_change": "-7.25%",
+        "price": "",
+        "symbol": "QNT"
+      },
+      {
+        "change": "-15.49",
+        "change_pts": null,
+        "close": null,
+        "name": "Dave Inc.",
+        "open": null,
+        "pct_change": "-6.51%",
+        "price": "",
+        "symbol": "DAVE"
+      }
+    ],
+    "scraped_at": "2026-12-28T20:17:54.395270-05:00"
   }
 }
