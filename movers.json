@@ -30921,5 +30921,112 @@
       }
     ],
     "scraped_at": "2026-12-28T20:17:54.395270-05:00"
+  },
+  "2026-12-29": {
+    "gainers": [
+      {
+        "change": "+2.52",
+        "change_pts": null,
+        "close": null,
+        "name": "IonQ, Inc.",
+        "open": null,
+        "pct_change": "+8.52%",
+        "price": "",
+        "symbol": "IONQ"
+      },
+      {
+        "change": "+2.46",
+        "change_pts": null,
+        "close": null,
+        "name": "Brookfield Renewable Partners Inc.",
+        "open": null,
+        "pct_change": "+7.10%",
+        "price": "",
+        "symbol": "BEP"
+      },
+      {
+        "change": "+7.51",
+        "change_pts": null,
+        "close": null,
+        "name": "International Seaways, Inc.",
+        "open": null,
+        "pct_change": "+6.75%",
+        "price": "",
+        "symbol": "INSW"
+      },
+      {
+        "change": "+15.45",
+        "change_pts": null,
+        "close": null,
+        "name": "Moderna, Inc.",
+        "open": null,
+        "pct_change": "+6.58%",
+        "price": "",
+        "symbol": "MRNA"
+      },
+      {
+        "change": "+14.89",
+        "change_pts": null,
+        "close": null,
+        "name": "Okta, Inc.",
+        "open": null,
+        "pct_change": "+6.45%",
+        "price": "",
+        "symbol": "OKTA"
+      }
+    ],
+    "losers": [
+      {
+        "change": "-8.52",
+        "change_pts": null,
+        "close": null,
+        "name": "Maase Inc.",
+        "open": null,
+        "pct_change": "-41.91%",
+        "price": "",
+        "symbol": "MAAS"
+      },
+      {
+        "change": "-1.56",
+        "change_pts": null,
+        "close": null,
+        "name": "Polibeli Group Ltd",
+        "open": null,
+        "pct_change": "-19.79%",
+        "price": "",
+        "symbol": "PLBL"
+      },
+      {
+        "change": "-0.69",
+        "change_pts": null,
+        "close": null,
+        "name": "Hyperliquid Strategies Inc.",
+        "open": null,
+        "pct_change": "-8.46%",
+        "price": "",
+        "symbol": "PURR"
+      },
+      {
+        "change": "-1.29",
+        "change_pts": null,
+        "close": null,
+        "name": "Agility Robotics, Inc.",
+        "open": null,
+        "pct_change": "-8.13%",
+        "price": "",
+        "symbol": "AGLT"
+      },
+      {
+        "change": "-0.68",
+        "change_pts": null,
+        "close": null,
+        "name": "Galaxy Digital",
+        "open": null,
+        "pct_change": "-6.38%",
+        "price": "",
+        "symbol": "GLXY"
+      }
+    ],
+    "scraped_at": "2026-12-29T20:13:33.038672-05:00"
   }
 }
