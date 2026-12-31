@@ -31028,5 +31028,112 @@
       }
     ],
     "scraped_at": "2026-12-29T20:13:33.038672-05:00"
+  },
+  "2026-12-30": {
+    "gainers": [
+      {
+        "change": "+0.80",
+        "change_pts": null,
+        "close": null,
+        "name": "Regencell Bioscience Holdings Limited",
+        "open": null,
+        "pct_change": "+17.41%",
+        "price": "",
+        "symbol": "RGC"
+      },
+      {
+        "change": "+2.85",
+        "change_pts": null,
+        "close": null,
+        "name": "AvePoint, Inc.",
+        "open": null,
+        "pct_change": "+14.67%",
+        "price": "",
+        "symbol": "AVPT"
+      },
+      {
+        "change": "+6.97",
+        "change_pts": null,
+        "close": null,
+        "name": "Radware Ltd.",
+        "open": null,
+        "pct_change": "+14.02%",
+        "price": "",
+        "symbol": "RDWR"
+      },
+      {
+        "change": "+18.80",
+        "change_pts": null,
+        "close": null,
+        "name": "Rubrik, Inc.",
+        "open": null,
+        "pct_change": "+12.58%",
+        "price": "",
+        "symbol": "RBRK"
+      },
+      {
+        "change": "+1.58",
+        "change_pts": null,
+        "close": null,
+        "name": "BlackBerry Limited",
+        "open": null,
+        "pct_change": "+12.20%",
+        "price": "",
+        "symbol": "BB"
+      }
+    ],
+    "losers": [
+      {
+        "change": "-1.51",
+        "change_pts": null,
+        "close": null,
+        "name": "Maase Inc.",
+        "open": null,
+        "pct_change": "-12.51%",
+        "price": "",
+        "symbol": "MAAS"
+      },
+      {
+        "change": "-1.54",
+        "change_pts": null,
+        "close": null,
+        "name": "Agility Robotics, Inc.",
+        "open": null,
+        "pct_change": "-10.46%",
+        "price": "",
+        "symbol": "AGLT"
+      },
+      {
+        "change": "-0.66",
+        "change_pts": null,
+        "close": null,
+        "name": "Polibeli Group Ltd",
+        "open": null,
+        "pct_change": "-10.00%",
+        "price": "",
+        "symbol": "PLBL"
+      },
+      {
+        "change": "-0.65",
+        "change_pts": null,
+        "close": null,
+        "name": "USA Rare Earth, Inc.",
+        "open": null,
+        "pct_change": "-8.96%",
+        "price": "",
+        "symbol": "USAR"
+      },
+      {
+        "change": "-5.96",
+        "change_pts": null,
+        "close": null,
+        "name": "Etsy, Inc.",
+        "open": null,
+        "pct_change": "-7.97%",
+        "price": "",
+        "symbol": "ETSY"
+      }
+    ],
+    "scraped_at": "2026-12-30T20:13:33.910331-05:00"
   }
 }
