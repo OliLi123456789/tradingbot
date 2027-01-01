@@ -31135,5 +31135,112 @@
       }
     ],
     "scraped_at": "2026-12-30T20:13:33.910331-05:00"
+  },
+  "2026-12-31": {
+    "gainers": [
+      {
+        "change": "+1.40",
+        "change_pts": null,
+        "close": null,
+        "name": "Trekor Metals Limited",
+        "open": null,
+        "pct_change": "+24.18%",
+        "price": "",
+        "symbol": "TGB"
+      },
+      {
+        "change": "+2.49",
+        "change_pts": null,
+        "close": null,
+        "name": "Hudbay Minerals Inc.",
+        "open": null,
+        "pct_change": "+13.79%",
+        "price": "",
+        "symbol": "HBM"
+      },
+      {
+        "change": "+6.09",
+        "change_pts": null,
+        "close": null,
+        "name": "Freeport-McMoRan Inc.",
+        "open": null,
+        "pct_change": "+12.17%",
+        "price": "",
+        "symbol": "FCX"
+      },
+      {
+        "change": "+0.82",
+        "change_pts": null,
+        "close": null,
+        "name": "SELLAS Life Sciences Group, Inc.",
+        "open": null,
+        "pct_change": "+8.60%",
+        "price": "",
+        "symbol": "SLS"
+      },
+      {
+        "change": "+0.85",
+        "change_pts": null,
+        "close": null,
+        "name": "Navient Corporation SR NT 6% 121543",
+        "open": null,
+        "pct_change": "+7.40%",
+        "price": "",
+        "symbol": "JSM"
+      }
+    ],
+    "losers": [
+      {
+        "change": "-3.59",
+        "change_pts": null,
+        "close": null,
+        "name": "Lycia Therapeutics, Inc.",
+        "open": null,
+        "pct_change": "-7.99%",
+        "price": "",
+        "symbol": "LYCA"
+      },
+      {
+        "change": "-10.36",
+        "change_pts": null,
+        "close": null,
+        "name": "Anthropic, PBC",
+        "open": null,
+        "pct_change": "-6.75%",
+        "price": "",
+        "symbol": "ANT"
+      },
+      {
+        "change": "-12.70",
+        "change_pts": null,
+        "close": null,
+        "name": "FTAI Aviation Ltd.",
+        "open": null,
+        "pct_change": "-6.57%",
+        "price": "",
+        "symbol": "FTAI"
+      },
+      {
+        "change": "-2.28",
+        "change_pts": null,
+        "close": null,
+        "name": "Alaska Air Group, Inc.",
+        "open": null,
+        "pct_change": "-6.20%",
+        "price": "",
+        "symbol": "ALK"
+      },
+      {
+        "change": "-4.58",
+        "change_pts": null,
+        "close": null,
+        "name": "Procore Technologies, Inc.",
+        "open": null,
+        "pct_change": "-6.08%",
+        "price": "",
+        "symbol": "PCOR"
+      }
+    ],
+    "scraped_at": "2026-12-31T20:14:03.075461-05:00"
   }
 }
